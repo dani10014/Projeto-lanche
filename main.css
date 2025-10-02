@@ -1,0 +1,158 @@
+/* --- ESTILOS GERAIS --- */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url('./Fundo.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+    padding-top: 80px; /* Ajuste para a altura exata do header */
+}
+
+/* --- CABEÇALHO --- */
+header {
+    background-color: #8a0e0e; /* Tom de vinho mais sofisticado */
+    color: white;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+header h2 {
+    font-size: 36px; /* Ajuste para melhor harmonia */
+    font-family: "Bebas Neue", sans-serif;
+}
+
+header .container-carrinho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 100%;
+    padding: 10px 20px;
+}
+
+header .botao-carrinho {
+    display: flex;
+    justify-content: flex-end;
+    /* Adicionado para que o hover tenha um efeito mais suave */
+    transition: background-color 0.3s;
+}
+
+header .botao-carrinho:hover {
+    background-color: rgba(5, 74, 5, 0.631);
+}
+
+/* --- CONTEÚDO PRINCIPAL --- */
+main section .container-cardapio {
+    background-color: black;
+    color: white;
+    display: flex;    
+    align-items: center;
+    padding: 12px 20px;
+    border-bottom: 1px solid rgb(52, 5, 5);
+    flex-direction: column;
+    gap: 8px;
+}
+
+main section .container-cardapio .horario {
+    font-size: 12px;
+    font-family: 'Roboto Condensed', sans-serif;
+}
+
+main section .container-cardapio .titulo-cardapio {
+    font-weight: bold;
+    font-size: 28px;
+    font-family: "Bebas Neue", sans-serif;
+    letter-spacing: 3px;
+}
+
+/* --- SEÇÃO DE PRODUTOS --- */
+main section .container-produtos {
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: 24px;
+    gap: 24px;
+}
+
+main section .produto {
+    background-color: #fff;
+    border: solid rgb(52, 5, 5) 3px;
+    border-radius: 10px;
+    color: black;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    align-items: center;
+    overflow: hidden; /* Garante que os cantos arredondados da imagem funcionem */
+}
+
+main section .produto img {
+    border-radius: 8px;
+    margin-bottom: 16px;
+    transition: filter 0.3s ease;
+}
+
+main section .produto:hover img {
+    filter: brightness(1.05); /* Efeito de brilho sutil na imagem */
+}
+
+main section .produto h3 {
+    font-size: 1.5em; /* Título do produto mais destacado */
+}
+
+main section .produto:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+main section .produto p {
+    color: #666; /* Cor mais suave para a descrição */
+    font-size: 0.9em;
+    margin-bottom: 16px;
+}
+
+.preco{
+    margin-top: auto; /* Empurra o preço e o botão para baixo */
+    font-family: "Bebas Neue", sans-serif;
+    letter-spacing: 1px;
+    color: #fff;
+    font-size: 1.3em;
+    background-color: #333;
+    padding: 4px 12px;
+    border-radius: 5px;
+}
+hr {
+    border: 1px solid #f0f0f0;
+    margin: 12px 0;
+    width: 100%;
+}
+
+.adicionar-carrinho {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: #c92222;
+    border: none;
+    color: white;
+    font-size: 14px;
+    padding: 12px 20px;
+    margin-top: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    border-radius: 5px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.adicionar-carrinho:hover {
+    background-color: #a11b1b; /* Tom mais escuro do botão */
+    color: white;
+}
